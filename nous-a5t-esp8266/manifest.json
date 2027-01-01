@@ -2,15 +2,15 @@
   "chipFamily": "ESP8266",
   "ota": {
     "path": "nous-a5t-esp8266.ota.bin",
-    "md5": "3a34c47b1e8c02e39505f69570c8039d",
-    "sha256": "3e3d62ffed44e30f9327df486ee2046fbcf9126983e7b77436e0fd3d729e60d7"
+    "md5": "592811c5320017482adf6b6d7be6b6b8",
+    "sha256": "86c8e962343313e40447c9eaa8ec59d214e34c9afe6855fd259ccf6759e5885d"
   },
   "parts": [
     {
       "path": "nous-a5t-esp8266.factory.bin",
       "offset": 0,
-      "md5": "3a34c47b1e8c02e39505f69570c8039d",
-      "sha256": "3e3d62ffed44e30f9327df486ee2046fbcf9126983e7b77436e0fd3d729e60d7"
+      "md5": "592811c5320017482adf6b6d7be6b6b8",
+      "sha256": "86c8e962343313e40447c9eaa8ec59d214e34c9afe6855fd259ccf6759e5885d"
     }
   ]
 }
